@@ -100,7 +100,7 @@ function certification() {
               <div className="text-3xl font-bold text-white">
                 Experience Certificate
               </div>
-              <div className="mb-1 text-sm text-gray-300 ">Scholtest Pvt. Ltd.</div>
+              <div className="mb-1 text-sm text-gray-300 ">Schotest Pvt. Ltd.</div>
               <div className="mb-1 text-sm text-gray-300 ">
                 Web Development Intern - Feb 2024 to Jul 2024 (6 months)
               </div>

@@ -49,7 +49,7 @@ function Experience() {
             />
 
             <div className="p-5">
-              <div className="text-xl font-bold text-white ">Scholtest Pvt. Ltd., Gurgaon</div>
+              <div className="text-xl font-bold text-white ">Schotest Pvt. Ltd., Gurgaon</div>
               <div className=" mb-2 text-sm text-gray-300">
                 Web Development Intern - Feb 2024 - Jul 2024 (6 mos)
               </div>
