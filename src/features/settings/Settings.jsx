@@ -53,25 +53,25 @@ function Settings() {
     },
     {
       name: "Twilight",
-      publisher: "shubham",
+      publisher: "Yuvraj",
       theme: "twilight",
       img: twilight
     },
     {
       name: "Oceanic",
-      publisher: "shubham",
+      publisher: "Yuvraj",
       theme: "oceanic",
       img: darkpro
     },
     {
       name: "Red",
-      publisher: "shubham",
+      publisher: "Yuvraj",
       theme: "pinkishDarkTheme",
       img: red
     },
     {
       name: "Yellow&Pink",
-      publisher: "shubham",
+      publisher: "Yuvraj",
       theme: "customDarkTheme",
       img: shades
     },
